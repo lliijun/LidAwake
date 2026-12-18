@@ -6,7 +6,7 @@ macOS 菜单栏小工具：接电合盖时保持系统常醒，让手机可以�
 
 ## 下载安装
 
-从本仓库的 [Releases](../../releases) 下载 `LidAwake-2.0.2-macOS-arm64.dmg`（或同名 `.zip`）：
+从本仓库的 [Releases](https://github.com/lliijun/LidAwake/releases) 下载 `LidAwake-2.0.2-macOS-arm64.dmg`（或同名 `.zip`）：
 
 1. 打开 `LidAwake-2.0.2-macOS-arm64.dmg`，把 **合盖常醒.app** 拖进「应用程序」文件夹。
 2. **首次打开**：当前安装包只有本机临时签名（ad-hoc），未经过 Apple 公证。首次双击若提示“无法验证开发者”，请右键点 **合盖常醒.app → 打开**，再按提示确认；或到「系统设置 → 隐私与安全性」里点 **仍要打开**。此后可正常打开。
